@@ -1,36 +1,128 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎮 Chompy Wordle
 
-## Getting Started
+A fun and engaging Wordle game built for [Chompy AI](https://chompyai.com) using Next.js and React.
 
-First, run the development server:
+![Chompy Logo](./public/chompy-transparent.png)
 
+## 🌟 Features
+
+- **Classic Wordle Gameplay**: Guess the 5-letter word in 5 attempts
+- **Real-time Feedback**: Visual indicators for correct letters, wrong positions, and incorrect letters
+- **Interactive Virtual Keyboard**: Click or use your physical keyboard to play
+- **Timer**: Track how long it takes you to solve each puzzle
+- **Game Reset**: Start a new game anytime with a fresh random word
+- **Responsive Design**: Optimized for both desktop and mobile devices
+- **Huge Word Bank**: Over 2,300 five-letter words to keep the game challenging
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js 18+ 
+- npm or yarn
+
+### Installation
+
+1. Clone the repository:
+```bash
+git clone <repository-url>
+cd wordle-chompy
+```
+
+2. Install dependencies:
+```bash
+npm install
+# or
+yarn install
+```
+
+3. Run the development server:
 ```bash
 npm run dev
 # or
 yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+4. Open [http://localhost:3000](http://localhost:3000) in your browser to start playing!
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🎯 How to Play
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. **Objective**: Guess the hidden 5-letter word in 5 attempts or fewer
+2. **Making Guesses**: Type or click letters to form your guess, then press Enter
+3. **Color Feedback**:
+   - 🟢 **Green**: Letter is correct and in the right position
+   - 🟡 **Yellow**: Letter is in the word but in the wrong position
+   - 🔴 **Red**: Letter is not in the word at all
+4. **Winning**: Guess the word correctly to win!
+5. **Reset**: Click the "Reset" button to start a new game with a different word
 
-## Learn More
+## 🛠️ Tech Stack
 
-To learn more about Next.js, take a look at the following resources:
+- **Frontend**: React 19, Next.js 15
+- **Styling**: Tailwind CSS 4
+- **Language**: TypeScript
+- **Build Tool**: Turbopack
+- **Utilities**: Lodash
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📁 Project Structure
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```
+wordle-chompy/
+├── app/
+│   ├── page.tsx          # Main game component
+│   ├── wordleData.ts     # Word bank with 2,300+ words
+│   ├── layout.tsx        # App layout
+│   ├── globals.css       # Global styles
+│   └── favicon.ico       # App icon
+├── public/
+│   ├── chompy-transparent.png
+│   └── chompy-with-text.png
+├── package.json
+└── README.md
+```
 
-## Deploy on Vercel
+## 🎨 Game Components
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- **Game Board**: 5x5 grid showing current and previous guesses
+- **Virtual Keyboard**: Interactive QWERTY keyboard with color-coded feedback
+- **Timer**: Real-time game duration tracker
+- **Status Bar**: Shows win/lose status and reset functionality
+- **Word Blocks**: Individual letter tiles with visual feedback
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🏗️ Development
+
+### Available Scripts
+
+- `npm run dev` - Start development server with Turbopack
+- `npm run build` - Build for production
+- `npm start` - Start production server
+- `npm run lint` - Run ESLint
+
+### Key Features Implementation
+
+- **Keyboard Input**: Supports both physical keyboard and virtual keyboard
+- **Game State Management**: React hooks for managing guesses, game status, and letter states
+- **Word Validation**: Each guess must be exactly 5 letters
+- **Random Word Selection**: Uses Lodash to randomly select from the word bank
+- **Responsive UI**: Tailwind CSS classes for mobile-first design
+
+## 🎯 Game Logic
+
+The game implements classic Wordle rules:
+- 5 attempts to guess a 5-letter word
+- Real-time feedback after each guess
+- Letter tracking (correct, wrong position, incorrect)
+- Win condition: correct word guessed
+- Lose condition: 5 incorrect guesses
+
+## 🤝 Contributing
+
+This is a fun project for Chompy AI. Feel free to suggest improvements or report issues!
+
+## 📧 Contact
+
+For questions about this project or Chompy AI, visit [https://chompyai.com](https://chompyai.com)
+
+---
+
+Made with ❤️ for Chompy AI
