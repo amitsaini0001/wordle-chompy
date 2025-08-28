@@ -2,7 +2,7 @@
 
 A fun and engaging Wordle game built for [Chompy AI](https://chompyai.com) using Next.js and React.
 
-![Chompy Logo](./public/chompy-transparent.png)
+<img src="./public/chompy-transparent.png" width="100px">
 
 ## 🌟 Features
 
