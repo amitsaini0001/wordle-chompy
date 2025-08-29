@@ -3,6 +3,7 @@ import { useEffect, useState } from "react";
 import { wordleData } from "./wordleData";
 import _ from "lodash";
 import Image from "next/image";
+import { Confetti } from "./confetti";
 
 // will keep al the key in upercase
 
@@ -177,6 +178,7 @@ export default function Home() {
             (_, index) => <EmptyRow key={index} />
           )}
       </div>
+      {gameStatus === "won" && <Confetti />}
       <VirtualKeyboard sendAlphabet={alphabetEvent} rightAlphabets={rightAlphabets} wrongAlphabets={wrongAlphabets} wrongPositions={wrongPositions} />
     </div>
   );
